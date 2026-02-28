@@ -1,0 +1,11 @@
+/**
+ * System Theme Stylesheet - Automatically uses light or dark based on system preference
+ */
+
+/* Import light theme by default */
+@import url("light.css");
+
+/* Use dark theme when system preference is dark */
+@media (prefers-color-scheme: dark) {
+	@import url("dark.css");
+}

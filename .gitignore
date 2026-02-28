@@ -1,0 +1,9 @@
+.env
+vendor/
+composer.lock
+application/logs/*
+!application/logs/index.html
+application/cache/*
+!application/cache/index.html
+.DS_Store
+node_modules/

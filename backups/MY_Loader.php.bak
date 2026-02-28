@@ -1,0 +1,27 @@
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+
+class MY_Loader extends CI_Loader {
+    public function __construct() {
+        parent::__construct();
+        $this->_load_dotenv();
+    }
+    
+    private function _load_dotenv() {
+        if (file_exists(FCPATH.'.env')) {
+            try {
+                $repository = \Dotenv\Repository\RepositoryBuilder::createWithNoAdapters()
+                    ->addAdapter(\Dotenv\Repository\Adapter\EnvConstAdapter::class)
+                    ->addAdapter(\Dotenv\Repository\Adapter\ServerConstAdapter::class)
+                    ->addAdapter(\Dotenv\Repository\Adapter\PutenvAdapter::class)
+                    ->immutable()
+                    ->make();
+
+                $dotenv = \Dotenv\Dotenv::create($repository, FCPATH);
+                $dotenv->load();
+            } catch (\Exception $e) {
+                log_message('error', 'Error loading .env file: '.$e->getMessage());
+            }
+        }
+    }
+}

@@ -1,0 +1,147 @@
+/**
+ * Light Theme Stylesheet
+ */
+
+ :root {
+    --color-primary: #4F46E5;
+    --color-secondary: #7C3AED;
+    --color-success: #10B981;
+    --color-danger: #EF4444;
+    --color-warning: #F59E0B;
+    --color-info: #3B82F6;
+    --color-light: #F3F4F6;
+    --color-dark: #1F2937;
+    --color-text-primary: #111827;
+    --color-text-secondary: #6B7280;
+    --color-body-bg: #FFFFFF;
+    --color-sidebar-bg: #F9FAFB;
+    --color-card-bg: #FFFFFF;
+    --color-input-bg: #F9FAFB;
+    --color-border-color: #E5E7EB;
+    --color-shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Apply light theme styles */
+body, body.theme-light {
+    background-color: var(--color-body-bg);
+    color: var(--color-text-primary);
+}
+
+/* Cards */
+.card {
+    background-color: var(--color-card-bg);
+    border-color: var(--color-border-color);
+    box-shadow: 0 0.125rem 0.25rem var(--color-shadow-color);
+}
+
+.card-header {
+    background-color: rgba(0, 0, 0, 0.03);
+    border-color: var(--color-border-color);
+}
+
+.card-footer {
+    background-color: rgba(0, 0, 0, 0.03);
+    border-color: var(--color-border-color);
+}
+
+/* Form elements */
+.form-control, 
+.form-select {
+    background-color: var(--color-input-bg);
+    border-color: var(--color-border-color);
+    color: var(--color-text-primary);
+}
+
+.form-control:focus, 
+.form-select:focus {
+    background-color: var(--color-input-bg);
+    border-color: var(--color-primary);
+    color: var(--color-text-primary);
+}
+
+.input-group-text {
+    background-color: var(--color-light);
+    border-color: var(--color-border-color);
+    color: var(--color-text-secondary);
+}
+
+/* Navbar & Sidebar */
+.navbar-top {
+    background-color: var(--color-body-bg);
+    border-color: var(--color-border-color);
+    box-shadow: 0 0.125rem 0.25rem var(--color-shadow-color);
+}
+
+#sidebar {
+    background-color: var(--color-sidebar-bg);
+    border-color: var(--color-border-color);
+}
+
+.sidebar-header {
+    border-color: var(--color-border-color);
+}
+
+.sidebar-link {
+    color: var(--color-text-secondary);
+}
+
+.sidebar-link:hover, 
+.sidebar-link.active {
+    background-color: var(--color-primary);
+    color: #fff;
+}
+
+/* Auth specific */
+.auth-wrapper {
+    background-color: var(--color-body-bg);
+}
+
+.auth-card {
+    background-color: var(--color-card-bg);
+    border-color: var(--color-border-color);
+    box-shadow: 0 0.5rem 1rem var(--color-shadow-color);
+}
+
+/* Tables */
+.table {
+    color: var(--color-text-primary);
+    border-color: var(--color-border-color);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+/* Borders */
+.border, .border-top, .border-end, .border-bottom, .border-start {
+    border-color: var(--color-border-color) !important;
+}
+
+/* Dropdowns */
+.dropdown-menu {
+    background-color: var(--color-body-bg);
+    border-color: var(--color-border-color);
+    box-shadow: 0 0.5rem 1rem var(--color-shadow-color);
+}
+
+.dropdown-item {
+    color: var(--color-text-primary);
+}
+
+.dropdown-item:hover, .dropdown-item:focus {
+    background-color: var(--color-light);
+    color: var(--color-text-primary);
+}
+
+.dropdown-divider {
+    border-color: var(--color-border-color);
+}
+
+/* Theme switcher */
+.theme-option {
+    color: var(--color-text-secondary);
+}
+
+.theme-option.active {
+    color: var(--color-primary);
+}

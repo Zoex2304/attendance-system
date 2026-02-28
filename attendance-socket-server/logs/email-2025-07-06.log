@@ -1,0 +1,21 @@
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+2025-07-06 22:08:23 [INFO] Email attempting to zikri@chillandbreak.com
+2025-07-06 22:08:23 [ERROR] Email failed to zikri@chillandbreak.com: nodemailer.createTransporter is not a function
+null

@@ -1,0 +1,27 @@
+{
+    "name": "attendance-socket-server",
+    "version": "1.0.0",
+    "description": "Socket.IO server for real-time attendance system",
+    "main": "socket-server.js",
+    "scripts": {
+        "start": "node socket-server.js",
+        "dev": "nodemon socket-server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.17.3",
+        "fs": "^0.0.1-security",
+        "https": "^1.0.0",
+        "nodemailer": "^7.0.4",
+        "path": "^0.12.7",
+        "socket.io": "^4.5.0",
+        "winston": "^3.17.0",
+        "winston-daily-rotate-file": "^5.0.0"
+    },
+    "devDependencies": {
+        "nodemon": "^2.0.15"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}

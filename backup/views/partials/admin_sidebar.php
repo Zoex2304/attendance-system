@@ -1,0 +1,79 @@
+<!-- Windows path: D:\xamp\htdocs\attendance-system\application\views\partials\admin_sidebar.php -->
+<!-- for this currenctly navbar , i test doestn seemms work i think -->
+<nav id="sidebar" class="<?= $this->session->userdata('sidebar_collapsed') ? 'collapsed' : '' ?>">
+
+    <div class="user-profile">
+        <div class="user-profile-image">
+            <img src="<?= base_url('assets/images/user-placeholder.jpg') ?>" alt="User" class="rounded-circle">
+        </div>
+        <div class="user-profile-info">
+            <h6 class="user-name"><?= $user->details->full_name ?? 'Admin User' ?></h6>
+            <p class="user-role"><?= ucfirst($user->role ?? 'Admin') ?></p>
+        </div>
+    </div>
+
+    <ul class="list-unstyled components">
+        <?php if (isset($menus) && !empty($menus)): ?>
+            <?php foreach ($menus as $menu): ?>
+                <?php
+                // Check if this is a container
+                $is_container = isset($menu->children) && is_array($menu->children);
+                ?>
+                <?php if ($is_container): ?>
+                    <!-- Container with submenu items -->
+                    <li class="<?= isset($menu->has_active) && $menu->has_active ? 'active' : '' ?>">
+                        <a href="#submenu-<?= $menu->id ?>" data-bs-toggle="collapse" class="sidebar-link dropdown-toggle <?= isset($menu->has_active) && $menu->has_active ? '' : 'collapsed' ?>">
+                            <i class="fas <?= $menu->icon ?>"></i>
+                            <span class="menu-text"><?= $menu->name ?></span>
+                        </a>
+                        <ul class="collapse list-unstyled <?= isset($menu->has_active) && $menu->has_active ? 'show' : '' ?>" id="submenu-<?= $menu->id ?>">
+                            <?php foreach ($menu->children as $child): ?>
+                                <li class="<?= isset($current_controller) && $current_controller == explode('/', $child->url)[0] &&
+                                                (isset($current_method) ? $current_method == (isset(explode('/', $child->url)[1]) ? explode('/', $child->url)[1] : 'index') : true) ? 'active' : '' ?>">
+                                    <a href="<?= base_url($child->url) ?>" class="sidebar-link">
+                                        <i class="fas <?= $child->icon ?>"></i>
+                                        <span class="menu-text"><?= $child->name ?></span>
+                                    </a>
+                                </li>
+                            <?php endforeach; ?>
+                        </ul>
+                    </li>
+                <?php else: ?>
+                    <!-- Single menu item without children -->
+                    <li class="<?= isset($current_controller) && $current_controller == explode('/', $menu->url)[0] ? 'active' : '' ?>">
+                        <a href="<?= base_url($menu->url) ?>" class="sidebar-link">
+                            <i class="fas <?= $menu->icon ?>"></i>
+                            <span class="menu-text"><?= $menu->name ?></span>
+                        </a>
+                    </li>
+                <?php endif; ?>
+            <?php endforeach; ?>
+        <?php endif; ?>
+
+
+        <!-- Logout (always shown) -->
+        <li>
+            <a href="<?= base_url('logout') ?>" class="sidebar-link">
+                <i class="fas fa-sign-out-alt"></i>
+                <span class="menu-text">Logout</span>
+            </a>
+        </li>
+    </ul>
+
+    <div class="sidebar-footer">
+        <div class="theme-switcher">
+            <a href="<?= base_url('admin/settings/set_theme/light') ?>" class="theme-option <?= is_theme_active('light') ? 'active' : '' ?>" title="Light Theme">
+                <i class="fas fa-sun"></i>
+            </a>
+            <a href="<?= base_url('admin/settings/set_theme/dark') ?>" class="theme-option <?= is_theme_active('dark') ? 'active' : '' ?>" title="Dark Theme">
+                <i class="fas fa-moon"></i>
+            </a>
+            <a href="<?= base_url('admin/settings/set_theme/system') ?>" class="theme-option <?= is_theme_active('system') ? 'active' : '' ?>" title="System Theme">
+                <i class="fas fa-laptop"></i>
+            </a>
+        </div>
+        <div class="version">
+            <span>v1.0.0</span>
+        </div>
+    </div>
+</nav>

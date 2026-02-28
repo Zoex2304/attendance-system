@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Konfirmasi Absensi</title>
+		<style>
+			/* Style untuk memastikan tampilan konsisten di berbagai email client */
+			body {
+				margin: 0;
+				padding: 0;
+				background-color: #f4f7f6;
+				font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+			}
+			.container {
+				width: 100%;
+				max-width: 600px;
+				margin: 0 auto;
+				background-color: #ffffff;
+				border-radius: 8px;
+				overflow: hidden;
+			}
+			.header {
+				background-color: #4a5568; /* Abu-abu gelap */
+				color: #ffffff;
+				padding: 20px 30px;
+				text-align: center;
+			}
+			.header h1 {
+				margin: 0;
+				font-size: 24px;
+			}
+			.content {
+				padding: 30px;
+				color: #2d3748; /* Abu-abu lebih gelap */
+				line-height: 1.6;
+			}
+			.content p {
+				margin: 0 0 15px 0;
+			}
+			.content strong {
+				color: #2d3748;
+			}
+			.details-table {
+				width: 100%;
+				border-collapse: collapse;
+				margin-top: 20px;
+				margin-bottom: 20px;
+			}
+			.details-table th,
+			.details-table td {
+				border: 1px solid #e2e8f0;
+				padding: 12px;
+				text-align: left;
+			}
+			.details-table th {
+				background-color: #edf2f7;
+				width: 35%;
+			}
+			.button-container {
+				text-align: center;
+				margin-top: 25px;
+			}
+			.button {
+				background-color: #3182ce; /* Biru */
+				color: #ffffff;
+				padding: 12px 25px;
+				text-decoration: none;
+				border-radius: 5px;
+				display: inline-block;
+			}
+			.footer {
+				background-color: #edf2f7;
+				color: #718096; /* Abu-abu terang */
+				padding: 20px 30px;
+				text-align: center;
+				font-size: 12px;
+			}
+			.footer a {
+				color: #4a5568;
+				text-decoration: none;
+			}
+		</style>
+	</head>
+	<body>
+		<table
+			width="100%"
+			border="0"
+			cellspacing="0"
+			cellpadding="0"
+			style="background-color: #f4f7f6"
+		>
+			<tr>
+				<td align="center" style="padding: 20px">
+					<table class="container" border="0" cellspacing="0" cellpadding="0">
+						<!-- Header -->
+						<tr>
+							<td class="header">
+								<h1>Absensi Berhasil</h1>
+							</td>
+						</tr>
+						<!-- Content -->
+						<tr>
+							<td class="content">
+								<p>Halo <strong>{{student_name}}</strong>,</p>
+								<p>
+									Sistem telah berhasil mencatat kehadiran Anda. Berikut adalah
+									rinciannya:
+								</p>
+
+								<table class="details-table">
+									<tr>
+										<th>Mata Kuliah</th>
+										<td>{{course_name}}</td>
+									</tr>
+									<tr>
+										<th>Jadwal</th>
+										<td>{{schedule_name}}</td>
+									</tr>
+									<tr>
+										<th>Waktu Absen</th>
+										<td>{{attendance_time}}</td>
+									</tr>
+								</table>
+
+								<p>
+									Terima kasih telah melakukan absensi tepat waktu. Tetap
+									semangat dalam belajar!
+								</p>
+
+								<div class="button-container">
+									<a
+										href="http://localhost/attendance-system"
+										class="button"
+										target="_blank"
+										rel="noopener noreferrer"
+										>Lihat Riwayat Absensi</a
+									>
+								</div>
+							</td>
+						</tr>
+						<!-- Footer -->
+						<tr>
+							<td class="footer">
+								<p>
+									&copy; {{current_year}} Sistem Absensi Otomatis. Semua hak
+									cipta dilindungi.
+								</p>
+								<p>
+									Email ini dibuat secara otomatis. Mohon untuk tidak membalas.
+								</p>
+							</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+	</body>
+</html>

@@ -1,0 +1,1 @@
+{"error":"nodemailer.createTransporter is not a function","level":"error","message":"Email failed to zikri@chillandbreak.com: nodemailer.createTransporter is not a function","recipientEmail":"zikri@chillandbreak.com","service":"attendance-socket-server","status":"failed","timestamp":"2025-07-06 22:08:23","type":"email"}

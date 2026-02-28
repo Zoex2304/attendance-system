@@ -1,0 +1,232 @@
+/**
+ * Attendance System Custom Styles
+ * Common styling for both teacher and student interfaces
+ */
+
+/* Icon circles */
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.icon-circle.sm {
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+}
+
+.icon-circle.lg {
+    width: 64px;
+    height: 64px;
+    font-size: 1.5rem;
+}
+
+/* Card styles */
+.card {
+    border-radius: 0.5rem;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-header {
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+/* Button styles */
+.btn {
+    border-radius: 0.375rem;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.btn-primary:hover {
+    background-color: #0062cc;
+    border-color: #0056b3;
+}
+
+.btn-lg {
+    padding: 0.75rem 1.5rem;
+    font-size: 1.1rem;
+}
+
+/* Alert styles */
+.alert {
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+.alert-heading {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* Code input styles */
+.code-input-container {
+    position: relative;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.code-input {
+    font-size: 2rem;
+    letter-spacing: 0.75rem;
+    text-align: center;
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 1rem 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+/* QR code styles */
+#qr-reader {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+#qr-reader video {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: cover !important;
+    border-radius: 12px;
+}
+
+/* Animation for scan line */
+#scan-line-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--bs-primary);
+    z-index: 100;
+    box-shadow: 0 0 8px rgba(var(--bs-primary-rgb), 0.8);
+    animation: scan-animation 2s linear infinite;
+}
+
+@keyframes scan-animation {
+    0% {
+        top: 20%;
+    }
+    50% {
+        top: 80%;
+    }
+    100% {
+        top: 20%;
+    }
+}
+
+/* Session code display */
+.code-display {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    display: inline-block;
+}
+
+.badge.fs-2 {
+    font-size: 1.75rem !important;
+    letter-spacing: 3px;
+    padding: 0.5rem 1rem !important;
+}
+
+/* Instructions lists */
+.instructions-list li, .tips-list li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.tips-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.pulse {
+    animation: pulse 1s infinite;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .icon-circle {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .code-input {
+        font-size: 1.75rem;
+        letter-spacing: 0.5rem;
+    }
+    
+    .badge.fs-2 {
+        font-size: 1.5rem !important;
+    }
+}
+
+/* Html5QrCode library overrides */
+#qr-reader__dashboard_section_swaplink {
+    display: none !important; /* Hide the default "Switch Camera" text link */
+}
+
+#qr-reader__dashboard_section_csr {
+    background-color: #f8f9fa !important;
+    padding: 16px !important;
+    border-bottom: 1px solid #eee !important;
+}
+
+#qr-reader__dashboard_section_csr button {
+    background-color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+    border-radius: 4px !important;
+    padding: 8px 16px !important;
+    font-size: 14px !important;
+}
+
+#qr-shaded-region {
+    border-width: 2px !important;
+    border-color: var(--bs-primary) !important;
+    border-radius: 12px !important;
+}
+
+.html5-qrcode-element {
+    width: 100% !important;
+}

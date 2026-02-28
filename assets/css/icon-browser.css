@@ -1,0 +1,82 @@
+/**
+ * Icon Browser CSS
+ * Styles for the Font Awesome icon browser
+ */
+
+/* Icon cards */
+.icon-card {
+    transition: all 0.2s ease;
+    border: 1px solid #dee2e6;
+}
+
+.icon-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-color: #adb5bd;
+}
+
+.icon-card:active {
+    transform: translateY(0);
+    background-color: #f8f9fa;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* Icon grid layout */
+.icon-grid {
+    margin-right: -8px;
+    margin-left: -8px;
+}
+
+.icon-grid .col-lg-2, 
+.icon-grid .col-md-3, 
+.icon-grid .col-sm-4, 
+.icon-grid .col-6 {
+    padding-right: 8px;
+    padding-left: 8px;
+}
+
+/* Search input */
+#icon-search {
+    border-radius: 0.25rem;
+}
+
+/* Category headers */
+.icon-category h5 {
+    color: #495057;
+    margin-top: 1rem;
+}
+
+/* Icon name and visual */
+.icon-card i {
+    color: #212529;
+}
+
+.icon-card .small {
+    color: #6c757d;
+    font-size: 0.75rem;
+}
+
+/* Toast notification */
+#icon-toast {
+    background-color: #fff;
+    border-left: 4px solid #28a745;
+}
+
+#icon-toast .toast-header {
+    background-color: #28a745;
+    color: #fff;
+}
+
+/* No results message */
+#no-results-message {
+    margin-top: 1rem;
+}
+
+/* Loading spinner */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}

@@ -1,0 +1,177 @@
+/* Authentication CSS Styles
+-------------------------------------------------- */
+
+/* Auth Wrapper
+-------------------------------------------------- */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    background-color: var(--color-body-bg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.auth-container {
+    max-width: 480px;
+}
+
+.auth-logo {
+    height: 60px;
+    margin-bottom: 1rem;
+}
+
+.auth-card {
+    border-radius: var(--border-radius);
+    box-shadow: 0 6px 18px var(--color-shadow-color);
+    margin-bottom: 2rem;
+    overflow: hidden;
+    border: none;
+}
+
+.auth-card .card-body {
+    padding: 2rem;
+}
+
+.auth-form {
+    margin-bottom: 1rem;
+}
+
+.auth-form .form-label {
+    font-weight: 500;
+    color: var(--color-text-primary);
+}
+
+.auth-form .form-control {
+    border-radius: var(--border-radius);
+    padding: 0.6rem 0.75rem;
+    height: calc(2.5rem + 2px);
+}
+
+.auth-form .form-control:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 0.2rem rgba(var(--color-primary-rgb), 0.25);
+}
+
+.auth-form .input-group-text {
+    border-top-left-radius: var(--border-radius);
+    border-bottom-left-radius: var(--border-radius);
+    padding: 0.6rem 0.75rem;
+    background-color: var(--color-light);
+    color: var(--color-text-secondary);
+}
+
+.auth-form .form-check-input:checked {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.auth-form .form-text {
+    color: var(--color-text-secondary);
+    font-size: 0.875rem;
+}
+
+.auth-form .btn {
+    font-weight: 500;
+    padding: 0.6rem 1rem;
+    height: 2.5rem;
+}
+
+.toggle-password {
+    border-top-right-radius: var(--border-radius);
+    border-bottom-right-radius: var(--border-radius);
+    padding: 0.6rem 0.75rem;
+    color: var(--color-text-secondary);
+}
+
+.toggle-password:hover {
+    color: var(--color-primary);
+}
+
+/* Social Login Buttons
+-------------------------------------------------- */
+.social-login {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.btn-google {
+    background-color: #4285F4;
+    color: white;
+    padding: 0.6rem 1rem;
+    font-weight: 500;
+}
+
+.btn-google:hover, .btn-google:focus {
+    background-color: #3367D6;
+    color: white;
+}
+
+.btn-facebook {
+    background-color: #1877F2;
+    color: white;
+    padding: 0.6rem 1rem;
+    font-weight: 500;
+}
+
+.btn-facebook:hover, .btn-facebook:focus {
+    background-color: #0D65D9;
+    color: white;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+/* Auth Footer
+-------------------------------------------------- */
+.auth-footer {
+    color: var(--color-text-secondary);
+    font-size: 0.875rem;
+}
+
+/* Responsive Adjustments
+-------------------------------------------------- */
+@media (max-width: 767.98px) {
+    .auth-card .card-body {
+        padding: 1.5rem;
+    }
+}
+
+/* Dark Theme Overrides
+-------------------------------------------------- */
+.theme-dark .auth-wrapper {
+    background-image: url('../images/auth-bg-dark.svg');
+}
+
+.theme-dark .auth-card {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid var(--color-border-color);
+}
+
+.divider span {
+    padding: 0 1rem;
+    color: var(--color-text-secondary);
+    font-size: 0.875rem;
+}
+

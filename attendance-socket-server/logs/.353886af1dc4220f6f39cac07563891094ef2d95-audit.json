@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 90
+    },
+    "auditLog": "D:\\xamp\\htdocs\\attendance-system\\attendance-socket-server\\logs\\.353886af1dc4220f6f39cac07563891094ef2d95-audit.json",
+    "files": [
+        {
+            "date": 1751814494148,
+            "name": "D:\\xamp\\htdocs\\attendance-system\\attendance-socket-server\\logs\\attendance-2025-07-06.log",
+            "hash": "caa3605249ebe8d414e43a0a163b4208823600d1db89942a13a03d07aaf25dbc"
+        }
+    ],
+    "hashType": "sha256"
+}
